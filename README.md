@@ -1,10 +1,6 @@
-<h3 align="center">18 y/o sw & hw developer based in Italy. Currently studying electronics in high school.</h3>  
+<h3 align="center">20 y/o sw & hw developer based in Italy. Currently studying electronics in high school.</h3>  
   
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=filipporomani&label=Profile%20views&color=0e75b6&style=flat" alt="filipporomani" /> </p>  
-  
-- 🔭 I’m currently working on various embedded systems using C++ & Espressif MCUs. I also develop APIs & backend software using Python.
-  
-- 👯 I’m looking to collaborate on **open-source libraries** and **any other embedded or software project** 
     
 - 📫 Reach me out via email at **filippo@romani.cc** or join [my Discord server](https://discord.gg/cNwtffeFbj)
     
